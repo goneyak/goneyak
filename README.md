@@ -1,80 +1,42 @@
-# 👩🏻‍⚕️ Goyeun Yun
+# Goyeun (Kona) Yun
 
-**Building clinically grounded decision-support systems for safer medication use in real-world care.**
+**Applied AI Engineering · Pharmaceutical Science · Analytics**
 
-I work on medication safety, polypharmacy, and decision support at the intersection of **pharmacy, regulatory strategy, and analytics**.
+Pharmacy taught me to think about people. Pharmaceutical development taught me to think about evidence. AI engineering taught me to rethink what is possible.
 
-My goal is not just to build models, but to build systems that clinicians can actually **trust, interpret, and use** in practice — because in healthcare, “probably works” is not a design standard.
-
----
-
-## What I Work On
-
-- **Medication safety** and safer medication use
-- **Polypharmacy** and complex medication decisions
-- **Guideline-grounded** and knowledge-guided decision support
-- **Patient-specific modeling** for treatment and dosing
-- Healthcare systems that are **usable, traceable, and safety-aware**
-
----
+I build and evaluate AI systems that make complex knowledge more accessible, trustworthy and actionable.
 
 ## Selected Projects
 
-### [DUR Risk Map: Contraindication Network for Medication Safety](https://github.com/goneyak/dur-network-visualization)
-An interactive medication safety prototype built on public Korean DUR contraindication data, designed to make drug–drug risk relationships more visible and easier to explore. The project also highlights vulnerable population signals to support more intuitive safety-oriented reasoning.
+| Project | Focus |
+|---|---|
+| [PharmSafe](https://github.com/goneyak/pharmsafe) | Medication safety information for pharmacy practice |
+| [Graph-RAG for Diabetes Care](https://github.com/goneyak/graph-rag-llm-diabetes) | Biomedical knowledge graphs and guideline-grounded retrieval |
+| [LLMSYN Reproduction](https://github.com/goneyak/llmsyn-repro) | Synthetic EHR generation, fidelity and downstream utility evaluation |
+| [DUR Risk Map](https://github.com/goneyak/dur-network-visualization) | Drug contraindication networks and medication safety |
+| [Obesity Analytics & RAG](https://github.com/goneyak/rag-llm-obesity) | Healthcare analytics and guideline-grounded retrieval |
+| [Revenue Forecast & Deal Optimizer](https://github.com/goneyak/revenue-forecast-deal-optimizer) | Time-series forecasting and decision optimisation |
 
-**Tech:** Python · Streamlit · NetworkX · Plotly · Medication safety data
+## Technical Focus
 
----
-
-### [Graph-RAG for Evidence-Based Diabetes Care](https://github.com/goneyak/graph-rag-llm-diabetes)
-A clinically oriented reasoning system integrating drug knowledge and guideline information to support more structured and traceable treatment decisions.
-
-**Tech:** Python · AWS · Knowledge Graph · RAG · LLM · React
-
----
-
-### [llmsyn-repro](https://github.com/goneyak/llmsyn-repro)
-A healthcare data reproduction and evaluation project focused on benchmarking, downstream utility, and practical model assessment for synthetic clinical data.
-
-**Tech:** Python · Evaluation Pipelines · Healthcare Data · Reproducibility
-
----
-
-## Technical Toolkit
-
-**Languages**  
-Python · R · SQL · JavaScript
-
-**Modeling & Analysis**  
-scikit-learn · PyTorch · statistical analysis · simulation modeling · clustering
-
-**Healthcare AI & Systems**  
-RAG · Knowledge Graphs · clinical reasoning workflows · patient-specific modeling
-
-**Infrastructure & Apps**  
-AWS · React · serverless architecture
-
----
+- **AI Engineering:** AI agents, RAG, knowledge graphs, information retrieval, AI evaluation
+- **Data Engineering:** Python, SQL, Databricks, document processing
+- **Analytics:** Statistical modelling, machine learning, simulation, experimental evaluation
+- **Life Sciences:** Clinical development, regulatory affairs, medication safety, biomedical research
 
 ## Background
 
-- **M.S. in Analytics** — Georgia Institute of Technology  
-- **Licensed Pharmacist (Korea)**  
-- Former **Regulatory Affairs Specialist** in pharmaceutical development
+- Data Solution Expert — ADA
+- Pharmaceutical development and regulatory affairs — Hanmi Pharmaceutical
+- Licensed pharmacist — South Korea
+- M.S. in Analytics — Georgia Institute of Technology
+- Doctor of Pharmacy — Gachon University
+- B.S. in Chemistry, Biology Emphasis — University of Utah
 
-That background shapes how I approach healthcare AI:  
-I care less about impressive models in isolation, and more about **clinically meaningful systems** that can hold up in real decision-making environments.
+## Scientific Research
+
+Co-first author of *Proteomic Profiling of Emiliania huxleyi Using a Three-Dimensional Separation Method Combined with Tandem Mass Spectrometry*, Molecules (2020). [Publication](https://doi.org/10.3390/molecules25133028)
 
 ---
 
-## Current Direction
-
-I’m especially interested in building systems for:
-
-- safer medication decisions
-- high-risk and complex patients
-- interpretable clinical decision support
-- real-world healthcare implementation
-
-Long term, I want to help build healthcare systems that are not only technically strong, but also **safe, practical, and worth trusting**.
+I believe progress should be measured not only by what we make possible, but by who gets to benefit from it.
