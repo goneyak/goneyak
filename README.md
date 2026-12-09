@@ -1,3 +1,5 @@
+![KONA — At the intersection of health, data and intelligence.](assets/kona-banner.svg)
+
 # Goyeun (Kona) Yun
 
 **Applied AI Engineering · Pharmaceutical Science · Analytics**
@@ -29,14 +31,20 @@ The healthcare projects are research or development-stage tools, not clinically 
 - **Analytics:** Statistical modelling, machine learning, simulation, experimental evaluation
 - **Life Sciences:** Clinical development, regulatory affairs, medication safety, biomedical research
 
-## Background
+## Professional Experience
 
 - Data Solution Expert — ADA
 - Pharmaceutical development and regulatory affairs — Hanmi Pharmaceutical
-- Licensed pharmacist — South Korea
+
+## Education
+
 - M.S. in Analytics — Georgia Institute of Technology
 - Doctor of Pharmacy — Gachon University
 - B.S. in Chemistry, Biology Emphasis — University of Utah
+
+## Professional Qualification
+
+- Licensed pharmacist — South Korea
 
 ## Scientific Research
 
