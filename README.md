@@ -28,13 +28,16 @@ The healthcare projects are research or development-stage tools, not clinically 
 
 ## Technical Focus
 
-| Competency | Expertise |
+| Domain | Core Competencies |
 |---|---|
-| Applied AI Engineering | Agent orchestration, RAG, retrieval evaluation |
-| Knowledge Engineering | Ontology, knowledge graphs, document processing, provenance |
-| Statistical & ML Modeling | Experimental design, Bayesian inference, model evaluation |
-| Data Engineering | Python, SQL, Databricks, data pipelines |
-| Pharmaceutical Science | Regulatory affairs, clinical development, pharmacology, medication safety |
+| **Applied AI Engineering** | LLM applications, agent orchestration, RAG, tool integration, structured outputs |
+| **Knowledge Engineering** | Ontology modeling, knowledge graphs, document parsing, semantic retrieval, evidence provenance |
+| **AI Evaluation & Reliability** | Retrieval evaluation, regression testing, experimental design, reproducibility, data leakage prevention |
+| **Statistical & Machine Learning** | Predictive modeling, time-series forecasting, Bayesian inference, clustering, simulation |
+| **Data Engineering** | Data integration, ETL pipelines, data modeling, data quality |
+| **Pharmaceutical & Clinical Science** | Drug development, regulatory affairs, clinical evidence assessment, pharmacokinetics, medication safety |
+
+**Technical Stack:** Python · SQL · JavaScript · TypeScript · Databricks · LangGraph · React · Streamlit · GitHub Actions
 
 ## Professional Experience
 
