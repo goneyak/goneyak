@@ -8,14 +8,19 @@ I build and evaluate AI systems that make complex knowledge more accessible, tru
 
 ## Selected Projects
 
-| Project | Focus |
+Research prototypes and engineering projects spanning medication information, clinical knowledge retrieval, statistical modelling and AI evaluation.
+
+| Project | Engineering focus |
 |---|---|
-| [PharmSafe](https://github.com/goneyak/pharmsafe) | Medication safety information for pharmacy practice |
-| [GP AI — Diabetes Guideline Q&A with Graph-RAG](https://github.com/goneyak/diabetes-guideline-graph-rag) | Biomedical knowledge graphs and guideline-grounded retrieval |
-| [DUR Risk Map](https://github.com/goneyak/dur-network-visualization) | Drug contraindication networks and medication safety |
-| [LLMSYN Reproduction](https://github.com/goneyak/llmsyn-repro) | Synthetic EHR generation, fidelity and downstream utility evaluation |
-| [Revenue Forecast & Deal Optimizer](https://github.com/goneyak/revenue-forecast-deal-optimizer) | Time-series forecasting and decision optimisation |
-| [Obesity Behavioral Modeling](https://github.com/goneyak/rag-llm-obesity) | Leakage-aware machine learning, exploratory clustering and experimental evaluation |
+| [PharmSafe](https://github.com/goneyak/pharmsafe) | Pharmacist-facing pregnancy medication reference · structured clinical information |
+| [GP AI — Diabetes Guideline Graph-RAG](https://github.com/goneyak/diabetes-guideline-graph-rag) | Typed clinical knowledge graphs · source-traceable evidence retrieval |
+| [Digoxin PK Simulator](https://github.com/goneyak/explainable-geriatric-digoxin-pk-simulator) | Bayesian pharmacokinetic simulation · uncertainty analysis |
+| [LLMSYN Reproduction](https://github.com/goneyak/llmsyn-repro) | Synthetic EHR generation · statistical fidelity and downstream utility |
+| [DUR Risk Map](https://github.com/goneyak/dur-network-visualization) | Medication contraindication networks · traceable Korean DUR records |
+| [Obesity Behavioral Modeling](https://github.com/goneyak/obesity-behavioral-modeling) | Leakage-aware classification · exploratory clustering |
+| [Revenue Forecast & Deal Optimizer](https://github.com/goneyak/revenue-forecast-deal-optimizer) | XGBoost forecasting · temporal backtesting and promotion scenario analysis |
+
+The healthcare projects are research or development-stage tools, not clinically validated decision-support systems. Collaborative projects distinguish team work from subsequent engineering contributions.
 
 ## Technical Focus
 
