@@ -11,7 +11,7 @@ I build and evaluate AI systems that make complex knowledge more accessible, tru
 | Project | Focus |
 |---|---|
 | [PharmSafe](https://github.com/goneyak/pharmsafe) | Medication safety information for pharmacy practice |
-| [Graph-RAG for Diabetes Care](https://github.com/goneyak/clinical-evidence-graph-rag) | Biomedical knowledge graphs and guideline-grounded retrieval |
+| [GP AI — Diabetes Guideline Q&A with Graph-RAG](https://github.com/goneyak/diabetes-guideline-graph-rag) | Biomedical knowledge graphs and guideline-grounded retrieval |
 | [LLMSYN Reproduction](https://github.com/goneyak/llmsyn-repro) | Synthetic EHR generation, fidelity and downstream utility evaluation |
 | [DUR Risk Map](https://github.com/goneyak/dur-network-visualization) | Drug contraindication networks and medication safety |
 | [Obesity Analytics & RAG](https://github.com/goneyak/rag-llm-obesity) | Healthcare analytics and guideline-grounded retrieval |
