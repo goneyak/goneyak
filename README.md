@@ -6,7 +6,9 @@
 
 Pharmacy taught me to think about people. Pharmaceutical development taught me to think about evidence. AI engineering taught me to rethink what is possible.
 
-I build and evaluate AI systems that make complex knowledge more accessible, trustworthy and actionable.
+I am a licensed pharmacist and applied AI engineer with a background in pharmaceutical development, regulatory affairs and analytics.
+
+My work focuses on translating complex scientific and clinical knowledge into structured, traceable and rigorously evaluated AI systems.
 
 ## Selected Projects
 
@@ -26,15 +28,30 @@ The healthcare projects are research or development-stage tools, not clinically 
 
 ## Technical Focus
 
-- **AI Engineering:** AI agents, RAG, knowledge graphs, information retrieval, AI evaluation
-- **Data Engineering:** Python, SQL, Databricks, document processing
-- **Analytics:** Statistical modelling, machine learning, simulation, experimental evaluation
-- **Life Sciences:** Clinical development, regulatory affairs, medication safety, biomedical research
+| Competency | Expertise |
+|---|---|
+| Applied AI Engineering | Agent orchestration, RAG, retrieval evaluation |
+| Knowledge Engineering | Ontology, knowledge graphs, document processing, provenance |
+| Statistical & ML Modeling | Experimental design, Bayesian inference, model evaluation |
+| Data Engineering | Python, SQL, Databricks, data pipelines |
+| Pharmaceutical Science | Regulatory affairs, clinical development, pharmacology, medication safety |
 
 ## Professional Experience
 
-- Data Solution Expert — ADA
-- Pharmaceutical development and regulatory affairs — Hanmi Pharmaceutical
+**ADA — Applied AI & Professional Services Engineering**
+
+- Enterprise AI agent development, knowledge retrieval and evaluation.
+- Data integration and AI solution engineering using Databricks.
+
+**Hanmi Pharmaceutical — Regulatory Affairs & Scientific Affairs**
+
+- Drug development and regulatory strategy.
+- Clinical and scientific evidence review.
+- Regulatory submissions and cross-functional coordination.
+
+**Pharmacy Practice — Licensed Pharmacist**
+
+- Medication counselling, medication safety and clinical information interpretation.
 
 ## Education
 
