@@ -14,20 +14,21 @@ My work focuses on translating complex scientific and clinical knowledge into st
 
 ## Selected Projects
 
-Research prototypes and engineering projects spanning medication information, clinical knowledge retrieval, statistical modelling and AI evaluation.
-
 | Project | Engineering focus |
 |---|---|
-| [PharmSafe](https://github.com/goneyak/pharmsafe) | Pharmacist-facing pregnancy medication reference · structured clinical information |
-| [Digoxin PK Simulator](https://github.com/goneyak/explainable-geriatric-digoxin-pk-simulator) | Bayesian pharmacokinetic simulation · uncertainty analysis |
+| **Clinical AI & knowledge engineering** | |
 | [GP AI — Diabetes Guideline Graph-RAG](https://github.com/goneyak/diabetes-guideline-graph-rag) | Typed clinical knowledge graphs · source-traceable evidence retrieval |
+| **Pharmaceutical science & medication safety** | |
+| [PharmSafe](https://github.com/goneyak/pharmsafe) | Pregnancy medication reference · structured clinical information |
+| [Digoxin PK Simulator](https://github.com/goneyak/explainable-geriatric-digoxin-pk-simulator) | Bayesian pharmacokinetic simulation · uncertainty analysis |
 | [DUR Risk Map](https://github.com/goneyak/dur-network-visualization) | Medication contraindication networks · traceable Korean DUR records |
-| [Obesity Behavioral Modeling](https://github.com/goneyak/obesity-behavioral-modeling) | Leakage-aware classification · exploratory clustering |
+| **Healthcare data science** | |
+| [Obesity Behavioral Modeling](https://github.com/goneyak/obesity-behavioral-modeling) | Patient segmentation · guideline-grounded generation · leakage-aware classification |
 | [LLMSYN Reproduction](https://github.com/goneyak/llmsyn-repro) | Synthetic EHR generation · statistical fidelity and downstream utility |
 
-Also: [Revenue Forecast & Deal Optimizer](https://github.com/goneyak/revenue-forecast-deal-optimizer) — XGBoost forecasting with temporal backtesting (team project, outside healthcare).
+Also: [Revenue Forecast & Deal Optimizer](https://github.com/goneyak/revenue-forecast-deal-optimizer) — XGBoost forecasting and promotion scenario analysis (team project).
 
-The healthcare projects are research or development-stage tools, not clinically validated decision-support systems. Collaborative projects distinguish team work from subsequent engineering contributions.
+Each project documents its research scope, results and individual or collaborative contributions.
 
 ## Technical Focus
 
